@@ -1276,7 +1276,7 @@ document.querySelectorAll(".hub-btn").forEach(btn => {
   });
 });
 document.addEventListener("keydown", ev => {
-  if (ev.key === "Escape") { closeGallery(); }
+  if (ev.key === "Escape" && typeof closeGallery === "function") { closeGallery(); }
 });
 
 </script>
