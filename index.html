@@ -49,7 +49,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#14171f">
 <meta name="description" content="APOC Survival — the Bastion of Last Hope campaign tracker.">
-<title>Canon — APOC Survival</title>
+<title>History — APOC Survival</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
@@ -811,6 +811,32 @@
   .back-to-hub{display:inline-block;padding:.34rem .85rem;border:1px solid var(--card-border);border-radius:999px;color:var(--primary);text-decoration:none;font-size:.85rem;font-weight:600;background:hsla(222,20%,14%,.55)}
   .back-to-hub:hover{border-color:var(--primary)}
 </style>
+<style>
+  /* HISTORY (Shaun, 2026-12-03): the Canon site renamed History.
+     ONE aesthetic across the whole APOC system — this page carries
+     the hub/tracker's own palette, type, and component styling,
+     unchanged. The rules below only apply those established system
+     treatments (same vars, same values as the tracker) to this
+     page's fold components for hierarchy and spacing. No new
+     palette, no new treatment, no content or behaviour change. */
+  .hero-hub-line{
+    display:inline-block;margin-top:8px;padding:.30rem .95rem .30rem calc(.95rem + .38em);
+    font-size:1.04rem;font-weight:700;letter-spacing:.38em;color:var(--primary);
+    border-top:1px solid var(--card-border);border-bottom:1px solid var(--card-border);
+  }
+  .panel{padding:18px 16px 14px;margin-top:14px}
+  #canonPanel .canon-item[open ],#canonPanel .law-item[open ]{border-color:var(--primary)}
+  #canonPanel .canon-item[open ]>summary,#canonPanel .law-item[open ]>summary{
+    color:var(--primary);border-bottom:1px solid var(--card-border);border-radius:8px 8px 0 0;
+  }
+  #canonPanel .law-why{line-height:1.66}
+  #canonPanel .law-why strong{color:var(--accent-foreground)}
+  #canonPanel .story-fold>summary:hover{color:var(--primary)}
+  @media (max-width:640px){
+    .panel{padding:14px 11px 10px}
+    .hero-hub-line{font-size:.94rem;letter-spacing:.30em;padding-left:calc(.8rem + .30em);padding-right:.8rem}
+  }
+</style>
 <body data-scene="bastion-streets">
 <div class="page">
   <p class="back-row"><a class="back-to-hub" href="https://11durrum11.github.io/APOC-Campaign-Tracker/" title="Back to the Campaign Hub">← Campaign Hub</a></p>
@@ -818,7 +844,7 @@
     <div class="hero-copy">
       <p class="eyebrow">The Bastion of Last Hope · 2511 DR <span id="siteVersion" hidden style="display:inline-block;margin-left:.45rem;padding:.05rem .45rem;border:1px solid rgba(255,255,255,.35);border-radius:.375rem;font-size:11px;font-weight:600;letter-spacing:.02em;opacity:.85;vertical-align:1px"></span></p>
       <h1>APOC Survival</h1>
-      <p class="eyebrow hero-hub-line" id="hubHeading">CANON</p>
+      <p class="eyebrow hero-hub-line" id="hubHeading">HISTORY</p>
       <!-- Version indicator (Shaun, 2026-11-04; moved up beside the
            year at his word, 2026-11-06): the little badge sits in the
            eyebrow line right after "2511 DR". The text comes from
